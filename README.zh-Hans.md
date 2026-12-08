@@ -10,6 +10,8 @@
 
 **每天更新：[今日鸟事](https://birdalbum.com/zh/daily/?utm_source=github&utm_medium=readme&utm_campaign=today-in-birds)。** 用这套贴纸做的每日小栏目：一天一个鸟类话题，比如总认错的两种鸟怎么分、这个季节谁在迁徙、鸟名是怎么来的。15种语言，北京时间每天早上更新一期。
 
+**只记得鸟是什么颜色？** 按颜色看带图片和名字的鸟：[黄色](https://birdalbum.com/zh/colors/yellow/?utm_source=github&utm_medium=readme&utm_campaign=bird-sticker-colors)、[红色](https://birdalbum.com/zh/colors/red/?utm_source=github&utm_medium=readme&utm_campaign=bird-sticker-colors)、[蓝色](https://birdalbum.com/zh/colors/blue/?utm_source=github&utm_medium=readme&utm_campaign=bird-sticker-colors)、[橙色](https://birdalbum.com/zh/colors/orange/?utm_source=github&utm_medium=readme&utm_campaign=bird-sticker-colors)、[绿色](https://birdalbum.com/zh/colors/green/?utm_source=github&utm_medium=readme&utm_campaign=bird-sticker-colors)、[黑白](https://birdalbum.com/zh/colors/black-and-white/?utm_source=github&utm_medium=readme&utm_campaign=bird-sticker-colors)，还能缩小到你所在的国家和州省；也可以[按颜色和大小认鸟](https://birdalbum.com/zh/identify/?utm_source=github&utm_medium=readme&utm_campaign=bird-sticker-colors)。海洋生物有姊妹站[seaalbum.com](https://seaalbum.com/zh/?utm_source=github&utm_medium=readme&utm_campaign=bird-sticker)。
+
 [花叔](https://github.com/alchaincyf)开源的全球鸟类贴纸库，贴纸出自花叔做的观鸟App「鸣迹」。按全球统一鸟类名录[AviList v2026](https://www.avilist.org/)整理，共1.1万多种鸟、45目249科。AviList是2025年首次发布的全球统一名录（IOC名录已停止更新，转而采用它）。AviList没有标为灭绝或可能灭绝的种全部收录；另有43种带灭绝相关标记、已有贴纸的种也保留了：灭绝、野外灭绝、可能灭绝，其中两种曾野外灭绝、现已重新引入（见`extinctionStatus`）。每种鸟都有贴纸。每种鸟都配有结构化数据：分类、最多43种语言的鸟名、各大数据库的编号，以及每张贴纸是依据什么生成的。
 
 > **2.0版把分类从IOC 15.2换成了AviList v2026。** 82种改了学名（`id`和贴纸路径随之改变），91个原独立种现在是别种的亚种，另有30个新种从原有物种中拆出。每一处变化都列在[`data/crosswalk-ioc15.2-avilist2026.csv`](data/crosswalk-ioc15.2-avilist2026.csv)里，每条记录的`previous`保留了旧的IOC编号。详见[更新记录](CHANGELOG.md)。
