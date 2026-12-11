@@ -78,4 +78,4 @@ the whole body"]
 
 ## Limits
 
-The images and the review are both AI, and some mistakes will only be found by people who know the birds. If you know one family well, [review it](../../../issues/new?template=family-review.yml); if you see a mistake, [report it](../../../issues/new?template=sticker-error.yml). Contributors are listed in [CONTRIBUTORS.md](../CONTRIBUTORS.md).
+The images and the review are both AI, and some mistakes will only be found by people who know the birds. If you know one family well, [review it](mailto:hello@birdalbum.com?subject=Family%20review); if you see a mistake, [report it](mailto:hello@birdalbum.com?subject=Sticker%20mistake). Contributors are listed in [CONTRIBUTORS.md](../CONTRIBUTORS.md).

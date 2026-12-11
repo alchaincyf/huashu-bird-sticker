@@ -28,6 +28,6 @@ For most stickers, a reference photo or a board of several images was used to ge
 
 多数贴纸用一张参考照片（或几张图拼成的参考板）来把辨识特征画对，398张只依据文字描述生成，见README的「参考照片」一节。**参考图本身不在仓库里**，已记录的出处，以及已知的作者和许可，逐种写在`data/species.json`里；部分早期贴纸的来源信息没有记全。照片的权利归原摄影师。
 
-If one of your photos was used as a reference for a sticker and you would rather it weren't, [open a takedown request](../../issues/new?template=takedown.yml). We will replace the sticker within 7 days.
+If one of your photos was used as a reference for a sticker and you would rather it weren't, [open a takedown request](mailto:hello@birdalbum.com?subject=Takedown%20request) (hello@birdalbum.com). We will replace the sticker within 7 days.
 
-如果你的照片被用作某张贴纸的参考，而你不希望这样，请[提交撤图申请](../../issues/new?template=takedown.yml)，我们会在7天内替换这张贴纸。
+如果你的照片被用作某张贴纸的参考，而你不希望这样，请[提交撤图申请](mailto:hello@birdalbum.com?subject=Takedown%20request)（hello@birdalbum.com），我们会在7天内替换这张贴纸。

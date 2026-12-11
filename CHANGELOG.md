@@ -4,10 +4,10 @@
 
 **8 stickers redrawn after user reports, and 52 stickers flipped to face left.** / **按用户报错重画8张贴纸，另有52张翻转为头朝左。**
 
-- *Fringilla teydea* (Tenerife Blue Chaffinch): richer slate-blue plumage, only slightly darker around the bill base and lores, and narrow blue-grey wing bars, instead of a grey bird with a black forehead mask and bright pale wing bars like the Gran Canaria Blue Chaffinch ([#27](https://github.com/alchaincyf/huashu-bird-sticker/issues/27)). Our feature card had asked for the dark forehead; two photos on the reference board were also replaced. / 蓝燕雀：改成偏蓝的石板蓝色，嘴基和眼先只略深，翅斑窄而带蓝灰色，不再是灰色身体加黑色额斑和醒目白翅斑（那是加纳利蓝燕雀的特征）（[#27](https://github.com/alchaincyf/huashu-bird-sticker/issues/27)）。原因之一是特征卡写了黑额；参考板也换了两张照片。
-- *Leucophaeus atricilla* (Laughing Gull): the breeding hood now covers the whole head and reaches the upper throat, with a white collar before the grey mantle; the head is smaller and the body and bill longer ([#28](https://github.com/alchaincyf/huashu-bird-sticker/issues/28)). The single reference photo was replaced with a board of four breeding adults in profile. / 笑鸥：繁殖羽黑头罩包住整个头部、延到上喉，与灰色肩背之间留一圈白颈；头改小，身体和喙改长（[#28](https://github.com/alchaincyf/huashu-bird-sticker/issues/28)）。原来只有一张参考照，换成四张繁殖羽成鸟侧面照组成的参考板。
-- Six stickers reported as too bulky or cartoonish were checked against photos and redrawn ([#30](https://github.com/alchaincyf/huashu-bird-sticker/issues/30)): *Pyrocephalus rubinus*, *Chiroxiphia caudata*, *Coryphospingus cucullatus*, *Poospiza nigrorufa*, *Sporophila caerulescens* and *Camptostoma obsoletum*. Proportions follow the photos more closely, and every foot shows three toes forward and one back. *Chiroxiphia caudata* now has a black tail with two short, pointed central feathers. / 按[#30](https://github.com/alchaincyf/huashu-bird-sticker/issues/30)反映「偏胖、偏卡通」的6张，对照照片核实后重画：猩红霸鹟、燕尾娇鹟、红冠雀、棕黑歌鹀、双领食籽雀、南无须小霸鹟。体态比例更贴近照片，每只脚都是三趾朝前、一趾朝后。燕尾娇鹟改为黑尾，中央两根尾羽稍长、末端尖。
-- 52 stickers that faced right were mirrored so that every sticker faces left, as the rest of the set does ([#24](https://github.com/alchaincyf/huashu-bird-sticker/issues/24)). Nothing else in these images changed. They include *Dacnis venusta*, *Carduelis citrinella*, *Passerina ciris*, *Monticola explorator* and *Tangara desmaresti*. / 52张头朝右的贴纸做了水平镜像，整套统一头朝左（[#24](https://github.com/alchaincyf/huashu-bird-sticker/issues/24)），画面其他部分不变。
+- *Fringilla teydea* (Tenerife Blue Chaffinch): richer slate-blue plumage, only slightly darker around the bill base and lores, and narrow blue-grey wing bars, instead of a grey bird with a black forehead mask and bright pale wing bars like the Gran Canaria Blue Chaffinch (#27). Our feature card had asked for the dark forehead; two photos on the reference board were also replaced. / 蓝燕雀：改成偏蓝的石板蓝色，嘴基和眼先只略深，翅斑窄而带蓝灰色，不再是灰色身体加黑色额斑和醒目白翅斑（那是加纳利蓝燕雀的特征）（#27）。原因之一是特征卡写了黑额；参考板也换了两张照片。
+- *Leucophaeus atricilla* (Laughing Gull): the breeding hood now covers the whole head and reaches the upper throat, with a white collar before the grey mantle; the head is smaller and the body and bill longer (#28). The single reference photo was replaced with a board of four breeding adults in profile. / 笑鸥：繁殖羽黑头罩包住整个头部、延到上喉，与灰色肩背之间留一圈白颈；头改小，身体和喙改长（#28）。原来只有一张参考照，换成四张繁殖羽成鸟侧面照组成的参考板。
+- Six stickers reported as too bulky or cartoonish were checked against photos and redrawn (#30): *Pyrocephalus rubinus*, *Chiroxiphia caudata*, *Coryphospingus cucullatus*, *Poospiza nigrorufa*, *Sporophila caerulescens* and *Camptostoma obsoletum*. Proportions follow the photos more closely, and every foot shows three toes forward and one back. *Chiroxiphia caudata* now has a black tail with two short, pointed central feathers. / 按#30反映「偏胖、偏卡通」的6张，对照照片核实后重画：猩红霸鹟、燕尾娇鹟、红冠雀、棕黑歌鹀、双领食籽雀、南无须小霸鹟。体态比例更贴近照片，每只脚都是三趾朝前、一趾朝后。燕尾娇鹟改为黑尾，中央两根尾羽稍长、末端尖。
+- 52 stickers that faced right were mirrored so that every sticker faces left, as the rest of the set does (#24). Nothing else in these images changed. They include *Dacnis venusta*, *Carduelis citrinella*, *Passerina ciris*, *Monticola explorator* and *Tangara desmaresti*. / 52张头朝右的贴纸做了水平镜像，整套统一头朝左（#24），画面其他部分不变。
 
 Four of the redrawn stickers now list a new reference board; see the updated counts in [data/README.md](data/README.md#reference-photos). / 重画的贴纸里有4张换了参考板，参考照分类计数已在 [data/README.md](data/README.md#reference-photos) 更新。
 
@@ -17,7 +17,7 @@ Four of the redrawn stickers now list a new reference board; see the updated cou
 
 We went through the last 297 species whose stickers had been generated from a written description alone; each has fewer than 10,000 GBIF occurrences. Reference photos came from iNaturalist research-grade observations (CC0, CC BY or CC BY-SA first) and Wikimedia Commons Quality images. Where fewer than four photographers had openly licensed photos, we also used CC BY-NC or CC BY-NC-SA photos; the stickers are drawn from these boards rather than copied, and each photo's license is listed in its `reference`. 119 species got a reference board and their stickers were reviewed against it. 7 matched the photos and were left as they are, still with `"reference": null`. 112 fell short. 95 of them were redrawn with the board and passed review against it plus the toe count, and now list the board as their reference (32 of these boards include CC BY-NC photos). 15 have not passed yet and keep their current stickers. Two species newly split in AviList are not yet in our redraw pipeline. For the other 178 species we found no usable photos, so their stickers are unchanged. / 检查了最后297种只凭文字描述生成的贴纸，这些种的GBIF记录都不到1万条。参考照来自iNaturalist研究级观察（优先CC0、CC BY或CC BY-SA）和维基共享资源Quality images；开放授权照片的拍摄者不到4位时，也用了CC BY-NC或CC BY-NC-SA照片。贴纸是照参考板画的，不是复制照片，每张照片的授权都写在`reference`里。119种配上了参考板，拿原贴纸对照审核：7张与照片相符，保持原样，`reference`仍是`null`；112张不过线，其中95张照参考板重画，通过了对照审核和数脚趾，现在`reference`记为这块参考板（其中32块含CC BY-NC照片）。15张还没过线，暂时沿用原图。另有2种是AviList新拆分的种，还没进重画流程。其余178种找不到能用的照片，贴纸不变。
 
-- *Megarynchus pitangua* (Boat-billed Flycatcher): the culmen now slopes gently from the forehead and hooks only near the tip, and the forehead is low, instead of a raven-like arched bill and a steep, rounded crown ([#23](https://github.com/alchaincyf/huashu-bird-sticker/issues/23)). Our trait card had described the bill wrongly; the reference board was also replaced with four clear side views (CC0 and CC BY). / 船嘴霸鹟：上嘴脊从额头平缓下斜，近尖端才下弯成小钩，额顶低平，不再像渡鸦那样整段拱起、额头陡圆（[#23](https://github.com/alchaincyf/huashu-bird-sticker/issues/23)）。原因是我们的特征卡把嘴形写错了；参考板也换成了四张侧面清楚的照片（CC0和CC BY）。
+- *Megarynchus pitangua* (Boat-billed Flycatcher): the culmen now slopes gently from the forehead and hooks only near the tip, and the forehead is low, instead of a raven-like arched bill and a steep, rounded crown (#23). Our trait card had described the bill wrongly; the reference board was also replaced with four clear side views (CC0 and CC BY). / 船嘴霸鹟：上嘴脊从额头平缓下斜，近尖端才下弯成小钩，额顶低平，不再像渡鸦那样整段拱起、额头陡圆（#23）。原因是我们的特征卡把嘴形写错了；参考板也换成了四张侧面清楚的照片（CC0和CC BY）。
 - *Melozone occipitalis* (Grey-crowned Ground Sparrow): a black throat and a yellow patch on the side of the neck, instead of a white throat with no yellow. / *Melozone occipitalis*：改成黑喉，补上颈侧黄斑，不再是白喉、没有黄斑。
 - *Synthliboramphus wumizusume* (Japanese Murrelet): a white throat instead of a black throat and upper breast. / 冠海雀：喉部改为白色，不再整片黑到上胸。
 - *Cicinnurus regius* (King Bird-of-paradise): the two tail wires now end in green spiral discs. / 王极乐鸟：两根饰尾末端补上绿色螺旋圆盘。
@@ -65,8 +65,8 @@ We went through the 30 most-recorded species (over 100,000 GBIF occurrences each
 
 **2 stickers corrected after reports from users.** / **按用户报错改正了2张贴纸。**
 
-- *Columba trocaz* (Trocaz Pigeon): the side of the neck now shows the fine silvery-white and dark grey scaling of this species, instead of the white neck patch and bright green gloss of the Common Wood Pigeon; darker, bluer grey overall and a more upright stance ([#14](https://github.com/alchaincyf/huashu-bird-sticker/issues/14)). The reference board was also replaced: two of its four photos were too distant or backlit to show the neck pattern. / 长趾鸽：颈侧改为该种细密的银白与深灰鳞状纹，不再是斑尾林鸽那样的白色颈斑和鲜绿光泽；整体更深、更偏蓝灰，站姿更直立。参考板也换了：原来四张里有两张太远或逆光，看不清颈部花纹。
-- *Coturnix coturnix* (Common Quail): sandy buff with soft contrast, and in the male only a narrow dark anchor on the throat, instead of a broad black throat band reaching the sides of the breast and a chestnut breast ([#15](https://github.com/alchaincyf/huashu-bird-sticker/issues/15)). This sticker had been generated from a written description alone; it now has a reference board of four openly licensed photos. / 西鹌鹑：改为沙黄底、对比柔和，雄鸟喉部只有一条窄的深色锚形斑，不再是延伸到胸侧的宽黑喉带和栗红胸。这张原来只凭文字描述生成，现在配了四张开放授权照片组成的参考板。
+- *Columba trocaz* (Trocaz Pigeon): the side of the neck now shows the fine silvery-white and dark grey scaling of this species, instead of the white neck patch and bright green gloss of the Common Wood Pigeon; darker, bluer grey overall and a more upright stance (#14). The reference board was also replaced: two of its four photos were too distant or backlit to show the neck pattern. / 长趾鸽：颈侧改为该种细密的银白与深灰鳞状纹，不再是斑尾林鸽那样的白色颈斑和鲜绿光泽；整体更深、更偏蓝灰，站姿更直立。参考板也换了：原来四张里有两张太远或逆光，看不清颈部花纹。
+- *Coturnix coturnix* (Common Quail): sandy buff with soft contrast, and in the male only a narrow dark anchor on the throat, instead of a broad black throat band reaching the sides of the breast and a chestnut breast (#15). This sticker had been generated from a written description alone; it now has a reference board of four openly licensed photos. / 西鹌鹑：改为沙黄底、对比柔和，雄鸟喉部只有一条窄的深色锚形斑，不再是延伸到胸侧的宽黑喉带和栗红胸。这张原来只凭文字描述生成，现在配了四张开放授权照片组成的参考板。
 
 The new versions passed review and the toe count. / 新版通过了审核和数脚趾。
 
@@ -101,10 +101,10 @@ Generated again / 重新生成:
 
 **4 stickers corrected after reports from users.** / **按用户报错改正了4张贴纸。**
 
-- *Ardea alba* (Great Egret): now shown in non-breeding plumage, with a yellow bill, no plumes and black legs and feet ([#13](https://github.com/alchaincyf/huashu-bird-sticker/issues/13)).
-- *Ramphiculus fischeri* (Red-eared Fruit Dove): the red ear patch is now a long patch from in front of the eye over the ear coverts, with the dark band behind it, instead of a round cheek spot ([#9](https://github.com/alchaincyf/huashu-bird-sticker/issues/9)).
-- *Stilpnia cayana* (Burnished-buff Tanager): now shows a male of the southern *flava* group, with black from the mask down the throat and breast to the mid-belly; the previous sticker showed the northern *cayana* group ([#8](https://github.com/alchaincyf/huashu-bird-sticker/issues/8)).
-- *Anthus spinoletta* (Water Pipit): smaller head and a longer, slimmer body, in line with the other pipits ([#11](https://github.com/alchaincyf/huashu-bird-sticker/issues/11)).
+- *Ardea alba* (Great Egret): now shown in non-breeding plumage, with a yellow bill, no plumes and black legs and feet (#13).
+- *Ramphiculus fischeri* (Red-eared Fruit Dove): the red ear patch is now a long patch from in front of the eye over the ear coverts, with the dark band behind it, instead of a round cheek spot (#9).
+- *Stilpnia cayana* (Burnished-buff Tanager): now shows a male of the southern *flava* group, with black from the mask down the throat and breast to the mid-belly; the previous sticker showed the northern *cayana* group (#8).
+- *Anthus spinoletta* (Water Pipit): smaller head and a longer, slimmer body, in line with the other pipits (#11).
 
 ## 2.3.6 — 2026-11-15
 
@@ -133,11 +133,11 @@ Generated again / 重新生成:
 
 - A reader found a Downy Woodpecker drawn with five toes on each foot. We then counted the toes on every sticker against each family's foot type: zygodactyl (two toes forward, two back) for woodpeckers, parrots, cuckoos, toucans and their relatives; no hind toe for plovers, bustards and others; a short raised hind toe for sandpipers, gamebirds and others. / 有读者发现绒啄木鸟每只脚画了5趾。我们随后按各科的足型逐张数了脚趾：啄木鸟、鹦鹉、杜鹃、巨嘴鸟等是对趾足（两趾向前、两趾向后）；鸻、鸨等没有后趾；鹬、雉等后趾短小、抬离地面。
 - 295 stickers with the wrong number or arrangement of toes, or with both feet tangled together, were generated again until a new version passed review, including the Downy Woodpecker (*Dryobates pubescens*) and the Northern Lapwing (*Vanellus vanellus*). A toe count is now part of every review. / 趾数或趾的朝向不对、两只脚缠在一起的295张，重新生成到新版过线，包括绒啄木鸟（*Dryobates pubescens*）和凤头麦鸡（*Vanellus vanellus*）。此后每次审核都会数脚趾。
-- Some stickers still show both feet overlapping side by side, so the toes are hard to count. If you find a foot that is wrong, please [report it](../../issues/new?template=sticker-error.yml). / 仍有一些贴纸两只脚前后叠在一起，脚趾不好数。发现脚画错了，欢迎[报错](../../issues/new?template=sticker-error.yml)。
+- Some stickers still show both feet overlapping side by side, so the toes are hard to count. If you find a foot that is wrong, please [report it](mailto:hello@birdalbum.com?subject=Sticker%20mistake). / 仍有一些贴纸两只脚前后叠在一起，脚趾不好数。发现脚画错了，欢迎[报错](mailto:hello@birdalbum.com?subject=Sticker%20mistake)。
 
 ## 2.3.2 — 2026-11-09
 
-- Sulphur-crested Cockatoo (*Cacatua galerita*) generated again with corrections for the folded wing, following [issue #3](../../issues/3). The feather groups of the folded wing still need work. / 葵花鹦鹉（*Cacatua galerita*）按 [issue #3](../../issues/3) 指出的折叠翼问题重新生成；折叠翼的羽区层次仍需继续改进。
+- Sulphur-crested Cockatoo (*Cacatua galerita*) generated again with corrections for the folded wing, following issue #3. The feather groups of the folded wing still need work. / 葵花鹦鹉（*Cacatua galerita*）按 issue #3 指出的折叠翼问题重新生成；折叠翼的羽区层次仍需继续改进。
 
 ## 2.3.1 — 2026-11-09
 
@@ -154,7 +154,7 @@ Generated again / 重新生成:
 - The 1,622 stickers left from earlier reviews were checked again to the stricter standard: 542 passed as they were, 1,080 were generated again until a new version passed. Stickers meeting the quality bar: 11,043 → 11,102 (all). / 早期审核留下的1,622张按更严的标准重审：542张原样通过，1,080张重新生成到新版过线。达到质量线的贴纸：11,043 → 11,102（全部）。
 - Since 5 November we no longer give the image model reference photos with all rights reserved, under Macaulay Library terms, or without a recorded license. 68 stickers generated after that date had been given such photos by mistake; they were generated again with Creative Commons or public-domain photos. The White Tern (*Gygis alba*) reference was also changed from CC BY-NC to CC0 and CC BY photos. / 11月5日起，不再把保留所有权利、Macaulay Library条款或没记录授权的照片交给生图模型。此后生成的贴纸里有68张误用了这类照片，已换CC授权或公有领域照片重新生成。白燕鸥（*Gygis alba*）的参考照也从CC BY-NC换成了CC0和CC BY照片。
 - `data/species.json`: stickers made without a reference photo now always have `"reference": null` (369 had left the field out); review scores of 455 stickers updated to the latest review; e-mail addresses removed from three photographer names. / `data/species.json`：没参考照的贴纸一律写`"reference": null`（此前369条省略了这个字段）；455张贴纸的审核分数更新为最近一次审核；3处摄影师署名里的邮箱地址已去掉。
-- New: [how the stickers are made](docs/how-the-stickers-are-made.md) (the loop, an example prompt, what we learned), a [family review](../../issues/new?template=family-review.yml) issue template and [CONTRIBUTORS.md](CONTRIBUTORS.md). Takedown requests now go through the [takedown form](../../issues/new?template=takedown.yml) only. / 新增[贴纸是怎么生成的](docs/how-the-stickers-are-made.zh-Hans.md)（流程、提示词案例、经验）、「审一个科」issue模板和[CONTRIBUTORS.md](CONTRIBUTORS.md)。撤图申请统一走[撤图表单](../../issues/new?template=takedown.yml)。
+- New: [how the stickers are made](docs/how-the-stickers-are-made.md) (the loop, an example prompt, what we learned), a [family review](mailto:hello@birdalbum.com?subject=Family%20review) issue template and [CONTRIBUTORS.md](CONTRIBUTORS.md). Takedown requests now go through the [takedown form](mailto:hello@birdalbum.com?subject=Takedown%20request) (hello@birdalbum.com) only. / 新增[贴纸是怎么生成的](docs/how-the-stickers-are-made.zh-Hans.md)（流程、提示词案例、经验）、「审一个科」issue模板和[CONTRIBUTORS.md](CONTRIBUTORS.md)。撤图申请统一走[撤图表单](mailto:hello@birdalbum.com?subject=Takedown%20request) (hello@birdalbum.com)。
 - `data/stickers.json` now covers all 11,011 species. / `data/stickers.json`覆盖全部11,011种。
 
 ## 2026-11-07 — one-line use / 一行代码用上
@@ -291,9 +291,9 @@ You can now use the stickers for any purpose, including in birding, bird-ID and 
 
 **3,038 stickers regenerated under a stricter review.** / **按更严的标准重新生成了3,038张贴纸。**
 
-We re-checked the stickers as plates for a field guide and generated new versions of the ones that fell short. A regenerated sticker passes only if identification, plumage, bill and eye, legs and feet, and proportions each score at least 3 out of 4, identification scores 4, and the reviewer would accept it as a field-guide plate. Feet now stand flat on an invisible ground line instead of gripping the air. Thanks to everyone who pointed out errors in [#1](../../issues/1) and [#3](../../issues/3).
+We re-checked the stickers as plates for a field guide and generated new versions of the ones that fell short. A regenerated sticker passes only if identification, plumage, bill and eye, legs and feet, and proportions each score at least 3 out of 4, identification scores 4, and the reviewer would accept it as a field-guide plate. Feet now stand flat on an invisible ground line instead of gripping the air. Thanks to everyone who pointed out errors in #1 and #3.
 
-按图鉴图版的标准重新审核，不达标的重新生成。重新生成的贴纸要辨识、羽色与斑纹、喙与眼、腿脚、比例五项都至少3分（满分4分）、辨识4分，并且审核员认可能当图鉴图版，才算过线。脚改为平踩在看不见的地面线上，不再悬空抓握。感谢在[#1](../../issues/1)、[#3](../../issues/3)指出错误的鸟友。
+按图鉴图版的标准重新审核，不达标的重新生成。重新生成的贴纸要辨识、羽色与斑纹、喙与眼、腿脚、比例五项都至少3分（满分4分）、辨识4分，并且审核员认可能当图鉴图版，才算过线。脚改为平踩在看不见的地面线上，不再悬空抓握。感谢在#1、#3指出错误的鸟友。
 
 - Stickers meeting the quality bar: 7,670 → 9,438 (of 11,064 files). / 达到质量线的贴纸：7,670 → 9,438（共11,064个文件）。
 - `sticker.reviewScore`, `meetsQualityBar` and `reference` are updated for the regenerated stickers. 152 were generated from a written description without a reference photo; their `reference` is `null`. / 重新生成的贴纸已更新`reviewScore`、`meetsQualityBar`、`reference`；其中152张不带参考照、只按文字说明重新生成，`reference`为`null`。
@@ -304,9 +304,9 @@ We re-checked the stickers as plates for a field guide and generated new version
 
 **Taxonomy moved from IOC World Bird List v15.2 to AviList v2026.** / **分类从IOC 15.2改为AviList v2026。**
 
-Why: IOC 15.2 was the last IOC list. In 2025 the IOC, Clements/eBird and BirdLife teams merged their work into AviList, the consensus global checklist, which updates every October. Reported in [#2](../../issues/2).
+Why: IOC 15.2 was the last IOC list. In 2025 the IOC, Clements/eBird and BirdLife teams merged their work into AviList, the consensus global checklist, which updates every October. Reported in #2.
 
-原因：IOC 15.2是IOC的最后一版。2025年IOC、Clements/eBird与BirdLife合并为全球统一名录AviList，每年10月更新。由[#2](../../issues/2)提出。
+原因：IOC 15.2是IOC的最后一版。2025年IOC、Clements/eBird与BirdLife合并为全球统一名录AviList，每年10月更新。由#2提出。
 
 Breaking changes / 不兼容的变化:
 
