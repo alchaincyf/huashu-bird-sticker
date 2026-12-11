@@ -1,5 +1,16 @@
 # Changelog / 更新记录
 
+## 2.3.14 — 2026-12-11
+
+**8 stickers redrawn after user reports, and 52 stickers flipped to face left.** / **按用户报错重画8张贴纸，另有52张翻转为头朝左。**
+
+- *Fringilla teydea* (Tenerife Blue Chaffinch): richer slate-blue plumage, only slightly darker around the bill base and lores, and narrow blue-grey wing bars, instead of a grey bird with a black forehead mask and bright pale wing bars like the Gran Canaria Blue Chaffinch ([#27](https://github.com/alchaincyf/huashu-bird-sticker/issues/27)). Our feature card had asked for the dark forehead; two photos on the reference board were also replaced. / 蓝燕雀：改成偏蓝的石板蓝色，嘴基和眼先只略深，翅斑窄而带蓝灰色，不再是灰色身体加黑色额斑和醒目白翅斑（那是加纳利蓝燕雀的特征）（[#27](https://github.com/alchaincyf/huashu-bird-sticker/issues/27)）。原因之一是特征卡写了黑额；参考板也换了两张照片。
+- *Leucophaeus atricilla* (Laughing Gull): the breeding hood now covers the whole head and reaches the upper throat, with a white collar before the grey mantle; the head is smaller and the body and bill longer ([#28](https://github.com/alchaincyf/huashu-bird-sticker/issues/28)). The single reference photo was replaced with a board of four breeding adults in profile. / 笑鸥：繁殖羽黑头罩包住整个头部、延到上喉，与灰色肩背之间留一圈白颈；头改小，身体和喙改长（[#28](https://github.com/alchaincyf/huashu-bird-sticker/issues/28)）。原来只有一张参考照，换成四张繁殖羽成鸟侧面照组成的参考板。
+- Six stickers reported as too bulky or cartoonish were checked against photos and redrawn ([#30](https://github.com/alchaincyf/huashu-bird-sticker/issues/30)): *Pyrocephalus rubinus*, *Chiroxiphia caudata*, *Coryphospingus cucullatus*, *Poospiza nigrorufa*, *Sporophila caerulescens* and *Camptostoma obsoletum*. Proportions follow the photos more closely, and every foot shows three toes forward and one back. *Chiroxiphia caudata* now has a black tail with two short, pointed central feathers. / 按[#30](https://github.com/alchaincyf/huashu-bird-sticker/issues/30)反映「偏胖、偏卡通」的6张，对照照片核实后重画：猩红霸鹟、燕尾娇鹟、红冠雀、棕黑歌鹀、双领食籽雀、南无须小霸鹟。体态比例更贴近照片，每只脚都是三趾朝前、一趾朝后。燕尾娇鹟改为黑尾，中央两根尾羽稍长、末端尖。
+- 52 stickers that faced right were mirrored so that every sticker faces left, as the rest of the set does ([#24](https://github.com/alchaincyf/huashu-bird-sticker/issues/24)). Nothing else in these images changed. They include *Dacnis venusta*, *Carduelis citrinella*, *Passerina ciris*, *Monticola explorator* and *Tangara desmaresti*. / 52张头朝右的贴纸做了水平镜像，整套统一头朝左（[#24](https://github.com/alchaincyf/huashu-bird-sticker/issues/24)），画面其他部分不变。
+
+Four of the redrawn stickers now list a new reference board; see the updated counts in [data/README.md](data/README.md#reference-photos). / 重画的贴纸里有4张换了参考板，参考照分类计数已在 [data/README.md](data/README.md#reference-photos) 更新。
+
 ## 2.3.13 — 2026-12-01
 
 **96 more stickers redrawn against photos, including one corrected after a user report.** / **又对照照片重画了96张贴纸，其中一张按用户报错改正。**

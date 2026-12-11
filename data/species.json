@@ -1,5 +1,5 @@
 {
- "version": "2.3.13",
+ "version": "2.3.14",
  "taxonomy": "AviList v2026",
  "count": 11011,
  "species": [
@@ -223091,10 +223091,29 @@
     "meetsQualityBar": true,
     "license": "CC-BY-4.0",
     "reference": {
-     "type": "photo",
-     "page": "https://www.inaturalist.org/observations/220246633",
-     "author": "ireneoubina",
-     "license": "CC BY-NC"
+     "type": "reference-board",
+     "items": [
+      {
+       "page": "https://www.inaturalist.org/observations/144069669",
+       "author": "Bert Filemyr",
+       "license": "CC BY-NC"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/260533245",
+       "author": "Eliott Brammer",
+       "license": "CC BY-NC"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/80305983",
+       "author": "jshelfrich",
+       "license": "CC BY-NC"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/3631698",
+       "author": "José Antonio Linage Espinosa",
+       "license": "CC BY-NC"
+      }
+     ]
     }
    },
    "previous": [
@@ -597314,7 +597333,7 @@
    "sticker": {
     "file": "stickers/Passeriformes/Pipridae/Chiroxiphia_caudata.webp",
     "kind": "ai-illustration",
-    "reviewScore": 90,
+    "reviewScore": 85,
     "meetsQualityBar": true,
     "license": "CC-BY-4.0",
     "reference": {
@@ -639684,7 +639703,7 @@
    "sticker": {
     "file": "stickers/Passeriformes/Tyrannidae/Camptostoma_obsoletum.webp",
     "kind": "ai-illustration",
-    "reviewScore": 95,
+    "reviewScore": 90,
     "meetsQualityBar": true,
     "license": "CC-BY-4.0",
     "reference": {
@@ -666111,7 +666130,7 @@
    "sticker": {
     "file": "stickers/Passeriformes/Tyrannidae/Pyrocephalus_rubinus.webp",
     "kind": "ai-illustration",
-    "reviewScore": 100,
+    "reviewScore": 90,
     "meetsQualityBar": true,
     "license": "CC-BY-4.0",
     "reference": {
@@ -1338544,12 +1338563,17 @@
    "sticker": {
     "file": "stickers/Passeriformes/Fringillidae/Fringilla_teydea.webp",
     "kind": "ai-illustration",
-    "reviewScore": 95,
+    "reviewScore": 90,
     "meetsQualityBar": true,
     "license": "CC-BY-4.0",
     "reference": {
      "type": "reference-board",
      "items": [
+      {
+       "page": "https://www.inaturalist.org/observations/2865822",
+       "author": "Paul Cools",
+       "license": "CC BY-NC"
+      },
       {
        "page": "https://www.inaturalist.org/observations/21735270",
        "author": "Charlotte Kirchner",
@@ -1338561,14 +1338585,9 @@
        "license": "CC BY"
       },
       {
-       "page": "https://www.inaturalist.org/observations/35899410",
-       "author": "Mike Kerry",
-       "license": "CC BY"
-      },
-      {
-       "page": "https://www.inaturalist.org/observations/91469352",
-       "author": "Manuel Cardeñosa",
-       "license": "CC0 1.0"
+       "page": "https://www.inaturalist.org/observations/216116034",
+       "author": "jjulio2000",
+       "license": "CC BY-NC"
       }
      ]
     }
@@ -1442738,14 +1442757,33 @@
    "sticker": {
     "file": "stickers/Passeriformes/Thraupidae/Coryphospingus_cucullatus.webp",
     "kind": "ai-illustration",
-    "reviewScore": 85,
+    "reviewScore": 90,
     "meetsQualityBar": true,
     "license": "CC-BY-4.0",
     "reference": {
-     "type": "photo",
-     "page": "https://www.inaturalist.org/observations/24456684",
-     "author": "Jorge Schlemmer",
-     "license": "All rights reserved"
+     "type": "reference-board",
+     "items": [
+      {
+       "page": "https://www.inaturalist.org/observations/81948652",
+       "author": "Pablo H Capovilla",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/297137346",
+       "author": "FERNANDO CARLOS RAFFO",
+       "license": "CC BY-NC"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/52887754",
+       "author": "Luciana Chiyo",
+       "license": "CC BY-NC"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/292782100",
+       "author": "Gustavo Fernando Durán",
+       "license": "CC BY-NC-SA"
+      }
+     ]
     }
    },
    "previous": [
@@ -1463756,7 +1463794,7 @@
    "sticker": {
     "file": "stickers/Passeriformes/Thraupidae/Sporophila_caerulescens.webp",
     "kind": "ai-illustration",
-    "reviewScore": 100,
+    "reviewScore": 95,
     "meetsQualityBar": true,
     "license": "CC-BY-4.0",
     "reference": {
@@ -1465500,14 +1465538,33 @@
    "sticker": {
     "file": "stickers/Passeriformes/Thraupidae/Poospiza_nigrorufa.webp",
     "kind": "ai-illustration",
-    "reviewScore": 80,
+    "reviewScore": 95,
     "meetsQualityBar": true,
     "license": "CC-BY-4.0",
     "reference": {
-     "type": "photo",
-     "page": "https://www.inaturalist.org/photos/177234831",
-     "author": "joseluisblazquez",
-     "license": "CC BY-NC"
+     "type": "reference-board",
+     "items": [
+      {
+       "page": "https://www.inaturalist.org/observations/302118894",
+       "author": "Agulian Carlos",
+       "license": "CC BY-NC"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/253071833",
+       "author": "Gonzalo González Mora",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/305797470",
+       "author": "arielclaramunt",
+       "license": "CC BY-NC"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/179406860",
+       "author": "Pablo Edgardo Lucconi Grisolia",
+       "license": "CC BY-NC"
+      }
+     ]
     }
    },
    "previous": [
