@@ -181,12 +181,12 @@ Alle 11.102 Sticker-Dateien sind KI-Illustrationen. Für jede Art haben wir Refe
 
 Jeder Sticker wurde danach von einem eigenen KI-Prüfer bewertet. Im November 2026 haben wir alle Sticker nach einem strengeren Maßstab erneut geprüft, als Tafeln für ein Bestimmungsbuch: Ein Sticker besteht nur, wenn Bestimmbarkeit, Gefieder, Schnabel und Auge, Beine und Füße sowie Proportionen jeweils mindestens 3 von 4 Punkten erreichen, die Bestimmbarkeit 4 Punkte erreicht und der Prüfer ihn als Bestimmungsbuch-Tafel akzeptieren würde. 77 Sticker bestanden unverändert; die übrigen 11.025 wurden so lange neu erzeugt, bis eine neue Fassung bestand.
 
-- **Alle 11.102 erfüllen unseren Qualitätsanspruch** (`"meetsQualityBar": true`): Jeder hat die oben beschriebene strengere Prüfung bestanden. Der Prüfer ist eine KI, kein Vogelexperte; bestanden heißt also nicht, dass ein Sticker fehlerfrei ist. Welche Arten von Fehlern Vogelbeobachter gefunden haben, zeigt [CONTRIBUTORS.md](CONTRIBUTORS.md).
+- **Alle 11.102 erfüllen unseren Qualitätsanspruch** (`"meetsQualityBar": true`): Jeder hat die oben beschriebene strengere Prüfung bestanden. Der Prüfer ist eine KI, kein Vogelexperte; bestanden heißt also nicht, dass ein Sticker fehlerfrei ist. Welche Arten von Fehlern Vogelbeobachter gefunden haben, zeigen [Issue #1](../../issues/1) und [Issue #3](../../issues/3).
 - **Einige wurden nur nach einer schriftlichen Beschreibung erzeugt**, ohne Referenzfoto (`"reference": null` in `data/species.json`; die Anzahl steht in [data/README.md](data/README.md#reference-photos)). Sie enthalten eher Fehler als Sticker, die mit einem Foto abgeglichen wurden. Auf [birdalbum.com](https://birdalbum.com/) trägt die Artseite jedes dieser Sticker einen zusätzlichen Hinweis.
 
-Das sind Illustrationen, keine Bestimmungsbuch-Tafeln. Sie sind als freundliches Bild des Vogels gedacht; bei feinen Details sollte man ein Bestimmungsbuch zurate ziehen. Wenn Sie einen Fehler entdecken, [schreiben Sie uns bitte eine E-Mail](mailto:hello@birdalbum.com): Korrekturen von Vogelbeobachtern sind der wertvollste Beitrag, den dieses Projekt bekommen kann.
+Das sind Illustrationen, keine Bestimmungsbuch-Tafeln. Sie sind als freundliches Bild des Vogels gedacht; bei feinen Details sollte man ein Bestimmungsbuch zurate ziehen. Wenn Sie einen Fehler entdecken, [eröffnen Sie bitte ein Issue](../../issues/new/choose): Korrekturen von Vogelbeobachtern sind der wertvollste Beitrag, den dieses Projekt bekommen kann.
 
-**Sie kennen eine Vogelgruppe gut?** [Prüfen Sie eine Familie](mailto:hello@birdalbum.com?subject=Family%20review) und sagen Sie uns, welche Sticker falsch sind. Jeder gemeldete Sticker wird neu erzeugt und erneut geprüft, und Ihr Name kommt in [CONTRIBUTORS.md](CONTRIBUTORS.md).
+**Sie kennen eine Vogelgruppe gut?** [Prüfen Sie eine Familie](../../issues/new?template=family-review.yml) und sagen Sie uns, welche Sticker falsch sind. Jeder gemeldete Sticker wird neu erzeugt und erneut geprüft, und Ihr Name kommt in [CONTRIBUTORS.md](CONTRIBUTORS.md).
 
 ## Zu den Referenzfotos
 
@@ -194,7 +194,7 @@ Das sind Illustrationen, keine Bestimmungsbuch-Tafeln. Sie sind als freundliches
 
 **Wie wir sie verwenden.** Für jede Art bekommt das Bildmodell ein oder mehrere Referenzfotos zusammen mit einer schriftlichen Beschreibung der Bestimmungsmerkmale gezeigt und zeichnet eine neue Illustration. Wie die Fotos verwendet wurden, hängt davon ab, wann ein Sticker entstanden ist. Frühe Sticker, die vor November 2026 erzeugt wurden, beruhten auf einem Foto pro Art, und sowohl das Aussehen des Vogels als auch seine Haltung auf diesem Foto dienten als Vorlage. Seit November 2026 dienen die Fotos nur noch dazu, das Aussehen des Vogels zu prüfen; Haltung, Bildaufbau, Hintergrund und Licht eines Fotos übernehmen wir nicht. Jeder Vogel wird in einer von uns festgelegten Standardhaltung auf schlichtem Hintergrund gezeichnet (bei den meisten Gruppen stehend im Profil; schwimmende, fliegende und einige andere Gruppen haben eigene Haltungen). Wo wir welche finden konnten, stammen die Fotos von mehreren Fotografen, damit ein Sticker die Art wiedergibt und nicht ein einzelnes Bild (6.369 Sticker entstanden mit einer Tafel aus mehreren Bildern). Bis auf 77 sind inzwischen alle frühen Sticker auf diese Weise neu erzeugt worden; diese 77 haben die strengere Prüfung unverändert bestanden. Anschließend prüft ein separater Prüfer die Zeichnung anhand der Bestimmungsmerkmale. Dieses Repository enthält keine Referenzfotos.
 
-**Nennung und Entfernung.** Die Referenzfotos, die wir zu jedem Sticker festgehalten haben (Seite sowie, soweit bekannt, Urheber und Lizenz), stehen in `sticker.reference` in `data/species.json`; Sticker, die nur nach einer schriftlichen Beschreibung erzeugt wurden, haben `"reference": null`. Eine Aufschlüsselung nach Lizenz der Referenzfotos steht in [data/README.md](data/README.md#reference-photos). Wenn eines Ihrer Fotos als Referenz verwendet wurde und Sie das nicht möchten, stellen Sie einen [Antrag auf Entfernung](mailto:hello@birdalbum.com?subject=Takedown%20request) (hello@birdalbum.com). Wir ersetzen den Sticker innerhalb von 7 Tagen.
+**Nennung und Entfernung.** Die Referenzfotos, die wir zu jedem Sticker festgehalten haben (Seite sowie, soweit bekannt, Urheber und Lizenz), stehen in `sticker.reference` in `data/species.json`; Sticker, die nur nach einer schriftlichen Beschreibung erzeugt wurden, haben `"reference": null`. Eine Aufschlüsselung nach Lizenz der Referenzfotos steht in [data/README.md](data/README.md#reference-photos). Wenn eines Ihrer Fotos als Referenz verwendet wurde und Sie das nicht möchten, stellen Sie einen [Antrag auf Entfernung](../../issues/new?template=takedown.yml). Wir ersetzen den Sticker innerhalb von 7 Tagen.
 
 ## Verwendung
 
@@ -227,7 +227,7 @@ cd huashu-bird-sticker && git sparse-checkout set data stickers/Strigiformes
 - [Everybird](https://github.com/yusuftaleb/everybird-stickers) von Yusuf Taleb: die Sticker, verkleinert und nach eBird-Code benannt.
 - Gelistet in [Awesome Public Datasets](https://github.com/awesomedata/apd-core) unter Biology.
 
-Sie nutzen es irgendwo? Schreiben Sie an hello@birdalbum.com, dann nehmen wir Sie hier auf.
+Sie nutzen es irgendwo? Eröffnen Sie ein Issue, dann nehmen wir Sie hier auf.
 
 ## Quellen
 
@@ -238,4 +238,4 @@ Sie nutzen es irgendwo? Schreiben Sie an hello@birdalbum.com, dann nehmen wir Si
 - Fotografen der Referenzfotos: pro Art in `data/species.json` genannt. Die Referenzfotos sind nicht Teil dieses Repositorys.
 - Die Sticker wurden für 鸣迹 (Mingji) gezeichnet, ein Vogelbeobachtungs-Notizbuch für iOS.
 
-Wenn eines Ihrer Fotos als Referenz für einen Sticker verwendet wurde und Sie das nicht möchten, stellen Sie einen [Antrag auf Entfernung](mailto:hello@birdalbum.com?subject=Takedown%20request) (hello@birdalbum.com). Wir ersetzen den Sticker innerhalb von 7 Tagen.
+Wenn eines Ihrer Fotos als Referenz für einen Sticker verwendet wurde und Sie das nicht möchten, stellen Sie einen [Antrag auf Entfernung](../../issues/new?template=takedown.yml). Wir ersetzen den Sticker innerhalb von 7 Tagen.

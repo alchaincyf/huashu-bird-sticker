@@ -182,12 +182,12 @@ GitHub 프로필, 블로그, Notion에 매일 바뀌는 새 카드를 넣어 보
 
 모든 스티커는 이후 별도의 AI 검수자가 채점했습니다. 2026년 11월에는 도감의 도판으로 쓸 수 있는지를 기준으로 더 엄격하게 모든 스티커를 재검수했습니다. 통과하려면 종 식별, 깃털, 부리와 눈, 다리와 발, 비율의 각 항목에서 4점 만점에 3점 이상을 받아야 하고, 종 식별은 4점이어야 하며, 검수자가 도감의 도판으로 받아들일 수 있다고 판단해야 합니다. 77장은 그대로 통과했고, 나머지 11,025장은 새 버전이 통과할 때까지 다시 생성했습니다.
 
-- **11,102장 모두 품질 기준을 충족합니다**(`"meetsQualityBar": true`). 모두 위의 더 엄격한 검수를 통과했습니다. 다만 검수자는 조류 전문가가 아니라 AI이므로, 통과했다고 해서 틀린 부분이 없다는 뜻은 아닙니다. 탐조인들이 찾아낸 오류의 종류는 [CONTRIBUTORS.md](CONTRIBUTORS.md)를 보세요.
+- **11,102장 모두 품질 기준을 충족합니다**(`"meetsQualityBar": true`). 모두 위의 더 엄격한 검수를 통과했습니다. 다만 검수자는 조류 전문가가 아니라 AI이므로, 통과했다고 해서 틀린 부분이 없다는 뜻은 아닙니다. 탐조인들이 찾아낸 오류의 종류는 [이슈 #1](../../issues/1)과 [이슈 #3](../../issues/3)을 보세요.
 - **일부 스티커는 참고 사진 없이 글로 된 설명만으로 생성했습니다**(`data/species.json`의 `"reference": null`, 개수는 [data/README.md](data/README.md#reference-photos) 참고). 사진과 대조한 스티커보다 틀린 부분이 있을 가능성이 큽니다. [birdalbum.com](https://birdalbum.com/)에서는 이런 스티커의 종 페이지에 따로 안내를 붙입니다.
 
-이것은 일러스트이지 도감의 도판이 아닙니다. 새의 모습을 친근하게 보여 주는 그림으로 보시고, 세부 특징에 의존할 때는 도감으로 확인해 주세요. 잘못된 부분을 발견하면 [이메일로 알려](mailto:hello@birdalbum.com) 주세요. 탐조인의 정정은 이 프로젝트가 받을 수 있는 가장 값진 기여입니다.
+이것은 일러스트이지 도감의 도판이 아닙니다. 새의 모습을 친근하게 보여 주는 그림으로 보시고, 세부 특징에 의존할 때는 도감으로 확인해 주세요. 잘못된 부분을 발견하면 [이슈를 열어](../../issues/new/choose) 주세요. 탐조인의 정정은 이 프로젝트가 받을 수 있는 가장 값진 기여입니다.
 
-**특정 조류 무리를 잘 아신다면** [한 과를 검토](mailto:hello@birdalbum.com?subject=Family%20review)해 어떤 스티커가 틀렸는지 알려 주세요. 지적해 주신 스티커는 모두 다시 생성해 재검토하고, 이름을 [CONTRIBUTORS.md](CONTRIBUTORS.md)에 올립니다.
+**특정 조류 무리를 잘 아신다면** [한 과를 검토](../../issues/new?template=family-review.yml)해 어떤 스티커가 틀렸는지 알려 주세요. 지적해 주신 스티커는 모두 다시 생성해 재검토하고, 이름을 [CONTRIBUTORS.md](CONTRIBUTORS.md)에 올립니다.
 
 ## 참고 사진 안내
 
@@ -195,7 +195,7 @@ GitHub 프로필, 블로그, Notion에 매일 바뀌는 새 카드를 넣어 보
 
 **참고 사진을 쓰는 방법.** 각 종을 그릴 때 이미지 생성 모델에 참고 사진 한 장 또는 여러 장과 식별 특징을 적은 설명을 함께 보여 주고, 새 일러스트를 그리게 합니다. 사진을 어떻게 썼는지는 스티커를 만든 시기에 따라 다릅니다. 2026년 11월 이전에 생성한 초기 스티커는 종마다 사진 한 장을 썼고, 그 사진 속 새의 생김새와 자세를 모두 참고했습니다. 2026년 11월부터는 사진을 새의 생김새를 확인하는 데만 쓰고, 사진의 자세, 구도, 배경, 조명은 사용하지 않습니다. 모든 새는 우리가 정한 표준 자세로, 배경 없이 그렸습니다(대부분의 무리는 서 있는 옆모습이고, 헤엄치는 새, 나는 새 등 몇몇 무리는 따로 정한 자세가 있습니다). 찾을 수 있는 경우에는 여러 촬영자의 사진을 사용해, 스티커가 특정한 사진 한 장이 아니라 그 종을 반영하도록 했습니다(여러 이미지를 모은 참고판으로 만든 스티커는 6,369장). 초기 스티커도 77장을 빼고는 모두 이 방식으로 다시 생성했고, 그 77장은 더 엄격한 검수를 그대로 통과했습니다. 그린 뒤에는 별도의 검토 모델이 식별 특징을 기준으로 확인합니다. 이 저장소에는 참고 사진이 들어 있지 않습니다.
 
-**출처 표기와 삭제 요청.** 저희가 기록해 둔 각 스티커의 참고 사진(페이지, 그리고 알려진 경우 작성자와 라이선스)은 `data/species.json`의 `sticker.reference`에 있습니다. 글로 된 설명만으로 생성한 스티커는 `"reference": null`입니다. 참고 사진 라이선스별 집계는 [data/README.md](data/README.md#reference-photos)에서 볼 수 있습니다. 본인이 촬영한 사진이 참고 자료로 사용되는 것을 원하지 않으시면, [삭제 요청](mailto:hello@birdalbum.com?subject=Takedown%20request) (hello@birdalbum.com)을 남겨 주세요. 7일 안에 그 스티커를 교체하겠습니다.
+**출처 표기와 삭제 요청.** 저희가 기록해 둔 각 스티커의 참고 사진(페이지, 그리고 알려진 경우 작성자와 라이선스)은 `data/species.json`의 `sticker.reference`에 있습니다. 글로 된 설명만으로 생성한 스티커는 `"reference": null`입니다. 참고 사진 라이선스별 집계는 [data/README.md](data/README.md#reference-photos)에서 볼 수 있습니다. 본인이 촬영한 사진이 참고 자료로 사용되는 것을 원하지 않으시면, [삭제 요청](../../issues/new?template=takedown.yml)을 남겨 주세요. 7일 안에 그 스티커를 교체하겠습니다.
 
 ## 사용하기
 
@@ -228,7 +228,7 @@ cd huashu-bird-sticker && git sparse-checkout set data stickers/Strigiformes
 - [Everybird](https://github.com/yusuftaleb/everybird-stickers) (Yusuf Taleb): 스티커를 축소해 eBird 코드로 관리해 사용합니다.
 - [Awesome Public Datasets](https://github.com/awesomedata/apd-core)의 Biology 분류에 수록.
 
-사용하고 계신다면 hello@birdalbum.com으로 알려 주세요. 여기에 추가하겠습니다.
+사용하고 계신다면 issue로 알려 주세요. 여기에 추가하겠습니다.
 
 ## 출처 표기
 
@@ -239,4 +239,4 @@ cd huashu-bird-sticker && git sparse-checkout set data stickers/Strigiformes
 - 참고 사진 촬영자: 종별로 `data/species.json`에 표기했습니다. 참고 사진은 이 저장소에 포함되어 있지 않습니다.
 - 스티커는 iOS용 탐조 기록 앱 鸣迹(Mingji)를 위해 그렸습니다.
 
-본인이 촬영한 사진이 참고 자료로 사용되는 것을 원하지 않으시면, [삭제 요청](mailto:hello@birdalbum.com?subject=Takedown%20request) (hello@birdalbum.com)을 남겨 주세요. 7일 안에 그 스티커를 교체하겠습니다.
+본인이 촬영한 사진이 참고 자료로 사용되는 것을 원하지 않으시면, [삭제 요청](../../issues/new?template=takedown.yml)을 남겨 주세요. 7일 안에 그 스티커를 교체하겠습니다.

@@ -182,12 +182,12 @@ Todos os 11.102 arquivos de adesivo são ilustrações feitas por IA. Para cada 
 
 Depois, cada adesivo recebeu a nota de um revisor de IA independente. Em novembro de 2026, reavaliamos todos os adesivos com um critério mais rigoroso, como pranchas de guia de campo: um adesivo só passa na revisão se identificação, plumagem, bico e olho, pernas e pés, e proporções receberem pelo menos 3 pontos de 4 em cada item, a identificação receber 4 e o revisor o aceitar como prancha de guia de campo. 77 adesivos passaram como estavam; os outros 11.025 foram gerados de novo até que uma nova versão passasse.
 
-- **Todos os 11.102 atingem nosso padrão de qualidade** (`"meetsQualityBar": true`): todos passaram pela revisão mais rigorosa descrita acima. O revisor é uma IA, não um especialista em aves, então passar não significa que o adesivo não tenha erros; veja [CONTRIBUTORS.md](CONTRIBUTORS.md) para conhecer os tipos de erro que observadores de aves encontraram.
+- **Todos os 11.102 atingem nosso padrão de qualidade** (`"meetsQualityBar": true`): todos passaram pela revisão mais rigorosa descrita acima. O revisor é uma IA, não um especialista em aves, então passar não significa que o adesivo não tenha erros; veja a [issue #1](../../issues/1) e a [issue #3](../../issues/3) para conhecer os tipos de erro que observadores de aves encontraram.
 - **Alguns foram gerados só a partir de uma descrição escrita**, sem foto de referência (`"reference": null` em `data/species.json`; o número está em [data/README.md](data/README.md#reference-photos)). Eles têm mais chance de conter erros do que os adesivos conferidos com uma foto. No [birdalbum.com](https://birdalbum.com/), a página da espécie traz um aviso extra para esses adesivos.
 
-São ilustrações, não pranchas de guia de campo. Veja-as como um desenho simpático da ave e consulte um guia de campo antes de confiar em algum detalhe fino. Se encontrar um erro, [escreva para nós](mailto:hello@birdalbum.com): correções de observadores de aves são a contribuição mais valiosa que este projeto pode receber.
+São ilustrações, não pranchas de guia de campo. Veja-as como um desenho simpático da ave e consulte um guia de campo antes de confiar em algum detalhe fino. Se encontrar um erro, [abra uma issue](../../issues/new/choose): correções de observadores de aves são a contribuição mais valiosa que este projeto pode receber.
 
-**Conhece bem um grupo de aves?** [Revise uma família](mailto:hello@birdalbum.com?subject=Family%20review) e diga quais stickers estão errados. Cada um que você apontar é gerado de novo e revisado, e seu nome entra em [CONTRIBUTORS.md](CONTRIBUTORS.md).
+**Conhece bem um grupo de aves?** [Revise uma família](../../issues/new?template=family-review.yml) e diga quais stickers estão errados. Cada um que você apontar é gerado de novo e revisado, e seu nome entra em [CONTRIBUTORS.md](CONTRIBUTORS.md).
 
 ## Sobre as fotos de referência
 
@@ -195,7 +195,7 @@ São ilustrações, não pranchas de guia de campo. Veja-as como um desenho simp
 
 **Como usamos.** Para cada espécie, o modelo de imagem vê uma ou mais fotos de referência junto com uma descrição escrita das marcas de identificação e desenha uma ilustração nova. O modo como as fotos foram usadas depende de quando o adesivo foi feito. Os adesivos antigos, gerados antes de novembro de 2026, usaram uma foto por espécie, e tanto a aparência da ave quanto a sua pose nessa foto serviram de referência. Desde novembro de 2026, as fotos servem só para conferir como a ave é; não usamos a pose, a composição, o fundo nem a iluminação da foto. Cada ave é desenhada numa pose padrão definida por nós, sobre um fundo liso (em pé e de perfil na maioria dos grupos; aves que nadam, aves em voo e alguns outros grupos têm poses próprias). Quando conseguimos encontrá-las, as fotos vêm de vários fotógrafos, para que o adesivo reflita a espécie e não uma única imagem (6.369 adesivos foram feitos com uma prancha de várias imagens). Desde então, todos os adesivos antigos, exceto 77, foram gerados de novo dessa forma; esses 77 passaram na revisão mais rigorosa como estavam. Depois, um revisor separado confere o desenho com base nas marcas de identificação. Este repositório não inclui nenhuma foto de referência.
 
-**Créditos e remoção.** As fotos de referência que registramos para cada adesivo (página e, quando conhecidos, autor e licença) estão listadas em `sticker.reference`, em `data/species.json`; os adesivos gerados só a partir de uma descrição escrita têm `"reference": null`. Um detalhamento por licença das fotos de referência está em [data/README.md](data/README.md#reference-photos). Se uma foto sua foi usada como referência e você prefere que não seja assim, [envie um pedido de remoção](mailto:hello@birdalbum.com?subject=Takedown%20request) (hello@birdalbum.com), e substituiremos o adesivo em até 7 dias.
+**Créditos e remoção.** As fotos de referência que registramos para cada adesivo (página e, quando conhecidos, autor e licença) estão listadas em `sticker.reference`, em `data/species.json`; os adesivos gerados só a partir de uma descrição escrita têm `"reference": null`. Um detalhamento por licença das fotos de referência está em [data/README.md](data/README.md#reference-photos). Se uma foto sua foi usada como referência e você prefere que não seja assim, [envie um pedido de remoção](../../issues/new?template=takedown.yml), e substituiremos o adesivo em até 7 dias.
 
 ## Como usar
 
@@ -228,7 +228,7 @@ cd huashu-bird-sticker && git sparse-checkout set data stickers/Strigiformes
 - [Everybird](https://github.com/yusuftaleb/everybird-stickers), de Yusuf Taleb: os stickers, reduzidos e nomeados pelo código do eBird.
 - Listado em [Awesome Public Datasets](https://github.com/awesomedata/apd-core), na categoria Biology.
 
-Usa em algum lugar? Escreva para hello@birdalbum.com e adicionamos você aqui.
+Usa em algum lugar? Abra uma issue e adicionamos você aqui.
 
 ## Créditos
 
@@ -239,4 +239,4 @@ Usa em algum lugar? Escreva para hello@birdalbum.com e adicionamos você aqui.
 - Fotógrafos das imagens de referência: creditados por espécie em `data/species.json`. As fotos de referência não estão incluídas neste repositório.
 - Adesivos desenhados para o 鸣迹 (Mingji), um caderno de observação de aves para iOS.
 
-Se uma foto sua foi usada como referência para um adesivo e você prefere que não seja assim, [envie um pedido de remoção](mailto:hello@birdalbum.com?subject=Takedown%20request) (hello@birdalbum.com), e substituiremos o adesivo em até 7 dias.
+Se uma foto sua foi usada como referência para um adesivo e você prefere que não seja assim, [envie um pedido de remoção](../../issues/new?template=takedown.yml), e substituiremos o adesivo em até 7 dias.

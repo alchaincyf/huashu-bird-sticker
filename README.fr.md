@@ -181,12 +181,12 @@ Les 11 102 fichiers d'autocollants sont des illustrations générées par IA. Po
 
 Chaque autocollant a ensuite été noté par un relecteur IA distinct. En novembre 2026, nous avons réexaminé tous les autocollants selon un critère plus strict, comme des planches de guide de terrain : un autocollant ne réussit la relecture que si chacun des cinq critères — identification, plumage, bec et œil, pattes et pieds, proportions — obtient au moins 3 sur 4, si l'identification obtient 4 et si le relecteur l'accepterait comme planche de guide de terrain. 77 autocollants l'ont réussie tels quels ; les 11 025 autres ont été générés à nouveau jusqu'à ce qu'une nouvelle version la réussisse.
 
-- **Les 11 102 atteignent notre seuil de qualité** (`"meetsQualityBar": true`) : tous ont réussi la relecture plus stricte décrite ci-dessus. Le relecteur est une IA, pas un spécialiste des oiseaux : réussir ne veut donc pas dire qu'un autocollant est sans erreur ; voir [CONTRIBUTORS.md](CONTRIBUTORS.md) pour les types d'erreurs relevées par des ornithologues amateurs.
+- **Les 11 102 atteignent notre seuil de qualité** (`"meetsQualityBar": true`) : tous ont réussi la relecture plus stricte décrite ci-dessus. Le relecteur est une IA, pas un spécialiste des oiseaux : réussir ne veut donc pas dire qu'un autocollant est sans erreur ; voir le [ticket n° 1](../../issues/1) et le [ticket n° 3](../../issues/3) pour les types d'erreurs relevées par des ornithologues amateurs.
 - **Certains ont été générés à partir d’une description écrite seulement**, sans photo de référence (`"reference": null` dans `data/species.json` ; le nombre figure dans [data/README.md](data/README.md#reference-photos)). Ils risquent davantage de contenir des erreurs que les stickers comparés à une photo. Sur [birdalbum.com](https://birdalbum.com/), la page de l’espèce porte un avertissement supplémentaire pour ces stickers.
 
-Ce sont des illustrations, pas des planches de guide de terrain. Voyez-les comme une image sympathique de l'oiseau, et consultez un guide de terrain avant de vous fier à un détail fin. Si vous repérez une erreur, [écrivez-nous](mailto:hello@birdalbum.com) : les corrections des ornithologues amateurs sont la contribution la plus précieuse que ce projet puisse recevoir.
+Ce sont des illustrations, pas des planches de guide de terrain. Voyez-les comme une image sympathique de l'oiseau, et consultez un guide de terrain avant de vous fier à un détail fin. Si vous repérez une erreur, [ouvrez un ticket](../../issues/new/choose) : les corrections des ornithologues amateurs sont la contribution la plus précieuse que ce projet puisse recevoir.
 
-**Vous connaissez bien un groupe d’oiseaux ?** [Relisez une famille](mailto:hello@birdalbum.com?subject=Family%20review) et dites-nous quels stickers sont faux. Chaque sticker signalé est régénéré et revu, et votre nom figure dans [CONTRIBUTORS.md](CONTRIBUTORS.md).
+**Vous connaissez bien un groupe d’oiseaux ?** [Relisez une famille](../../issues/new?template=family-review.yml) et dites-nous quels stickers sont faux. Chaque sticker signalé est régénéré et revu, et votre nom figure dans [CONTRIBUTORS.md](CONTRIBUTORS.md).
 
 ## À propos des photos de référence
 
@@ -194,7 +194,7 @@ Ce sont des illustrations, pas des planches de guide de terrain. Voyez-les comme
 
 **Comment nous l'utilisons.** Pour chaque espèce, on montre au modèle d'image une ou plusieurs photos de référence avec une description écrite des critères d'identification, et il dessine une nouvelle illustration. La façon dont les photos ont servi dépend de la date de l'autocollant. Les premiers autocollants, générés avant novembre 2026, s'appuyaient sur une photo par espèce, et l'apparence de l'oiseau comme sa posture sur cette photo servaient de référence. Depuis novembre 2026, les photos servent uniquement à vérifier l'apparence de l'oiseau ; nous ne reprenons ni la posture, ni la composition, ni l'arrière-plan, ni la lumière de la photo. Chaque oiseau est dessiné dans une posture standard fixée par nous, sur un fond uni (debout et de profil pour la plupart des groupes ; les oiseaux qui nagent, ceux qui volent et quelques autres groupes ont leurs propres postures). Quand nous avons pu en trouver, les photos proviennent de plusieurs photographes, afin qu'un autocollant reflète l'espèce plutôt qu'une image en particulier (6 369 autocollants ont été faits avec une planche de plusieurs images). Depuis, tous les premiers autocollants sauf 77 ont été générés à nouveau de cette façon ; ces 77 ont réussi tels quels la relecture plus stricte. Un relecteur distinct vérifie ensuite le dessin au regard des critères d'identification. Ce dépôt ne contient aucune photo de référence.
 
-**Crédits et retrait.** Les photos de référence que nous avons notées pour chaque autocollant (page et, quand ils sont connus, auteur et licence) sont listées dans `sticker.reference`, dans `data/species.json` ; les autocollants générés à partir d'une description écrite seulement ont `"reference": null`. Une répartition selon la licence des photos de référence se trouve dans [data/README.md](data/README.md#reference-photos). Si l'une de vos photos a servi de référence et que vous préférez qu'elle ne le soit pas, [faites une demande de retrait](mailto:hello@birdalbum.com?subject=Takedown%20request) (hello@birdalbum.com) : nous remplacerons l'autocollant sous 7 jours.
+**Crédits et retrait.** Les photos de référence que nous avons notées pour chaque autocollant (page et, quand ils sont connus, auteur et licence) sont listées dans `sticker.reference`, dans `data/species.json` ; les autocollants générés à partir d'une description écrite seulement ont `"reference": null`. Une répartition selon la licence des photos de référence se trouve dans [data/README.md](data/README.md#reference-photos). Si l'une de vos photos a servi de référence et que vous préférez qu'elle ne le soit pas, [faites une demande de retrait](../../issues/new?template=takedown.yml) : nous remplacerons l'autocollant sous 7 jours.
 
 ## Utilisation
 
@@ -227,7 +227,7 @@ cd huashu-bird-sticker && git sparse-checkout set data stickers/Strigiformes
 - [Everybird](https://github.com/yusuftaleb/everybird-stickers), de Yusuf Taleb : les stickers, réduits et nommés par code eBird.
 - Référencé dans [Awesome Public Datasets](https://github.com/awesomedata/apd-core), catégorie Biology.
 
-Vous l’utilisez quelque part ? Écrivez à hello@birdalbum.com et nous vous ajouterons ici.
+Vous l’utilisez quelque part ? Ouvrez une issue et nous vous ajouterons ici.
 
 ## Crédits
 
@@ -238,4 +238,4 @@ Vous l’utilisez quelque part ? Écrivez à hello@birdalbum.com et nous vous aj
 - Photographes des images de référence : mentionnés espèce par espèce dans `data/species.json`. Les photos de référence ne sont pas incluses dans ce dépôt.
 - Autocollants dessinés pour 鸣迹 (Mingji), un carnet d'observation des oiseaux pour iOS.
 
-Si l'une de vos photos a servi de référence pour un autocollant et que vous préférez qu'elle ne le soit pas, [faites une demande de retrait](mailto:hello@birdalbum.com?subject=Takedown%20request) (hello@birdalbum.com) : nous remplacerons l'autocollant sous 7 jours.
+Si l'une de vos photos a servi de référence pour un autocollant et que vous préférez qu'elle ne le soit pas, [faites une demande de retrait](../../issues/new?template=takedown.yml) : nous remplacerons l'autocollant sous 7 jours.

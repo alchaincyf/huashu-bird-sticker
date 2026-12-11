@@ -187,12 +187,12 @@ All 11,102 sticker files are AI-generated illustrations, and every file says so 
 
 Every sticker was then scored by a separate AI reviewer. In November 2026 we re-checked all of them to a stricter standard, as plates for a field guide: a sticker passes only if identification, plumage, bill and eye, legs and feet, and proportions each score at least 3 out of 4, identification scores 4, and the reviewer would accept it as a field-guide plate. 77 stickers passed as they were; the other 11,025 were generated again until a new version passed.
 
-- **All 11,102 meet our quality bar** (`"meetsQualityBar": true`): every one passed the stricter review above. The reviewer is an AI, not a bird expert, so passing does not mean a sticker has no mistakes; [CONTRIBUTORS.md](CONTRIBUTORS.md) lists the kinds of error birders have found.
+- **All 11,102 meet our quality bar** (`"meetsQualityBar": true`): every one passed the stricter review above. The reviewer is an AI, not a bird expert, so passing does not mean a sticker has no mistakes; [issue #1](../../issues/1) and [issue #3](../../issues/3) show the kinds of error birders have found.
 - **Some were drawn from a written description alone**, without any reference photo (`"reference": null` in `data/species.json`; the count is in [data/README.md](data/README.md#reference-photos)). They are more likely to contain mistakes than stickers checked against a photo. On [birdalbum.com](https://birdalbum.com/), the species page of each of these stickers carries an extra notice.
 
-These are illustrations, not field-guide plates. Treat them as a friendly picture of the bird, and check a field guide before relying on a fine detail. If you spot a mistake, please [email us](mailto:hello@birdalbum.com) — corrections from birders are the most valuable contribution this project can get.
+These are illustrations, not field-guide plates. Treat them as a friendly picture of the bird, and check a field guide before relying on a fine detail. If you spot a mistake, please [open an issue](../../issues/new/choose) — corrections from birders are the most valuable contribution this project can get.
 
-**Know a group of birds well?** [Review one family](mailto:hello@birdalbum.com?subject=Family%20review): tell us which of its stickers are wrong. Each one you flag is regenerated and reviewed again, and you are credited in [CONTRIBUTORS.md](CONTRIBUTORS.md).
+**Know a group of birds well?** [Review one family](../../issues/new?template=family-review.yml): tell us which of its stickers are wrong. Each one you flag is regenerated and reviewed again, and you are credited in [CONTRIBUTORS.md](CONTRIBUTORS.md).
 
 ## About the reference photos
 
@@ -200,7 +200,7 @@ These are illustrations, not field-guide plates. Treat them as a friendly pictur
 
 **How we use it.** The image model is given a written description of the species' field marks together with reference photos, and generates a new illustration. How the photos were used depends on when a sticker was made. Early stickers, generated before November 2026, used one photo per species, and both the bird's appearance and its pose in that photo served as reference. Since November 2026, the photos are used only to check what the bird looks like, and every bird is drawn in a standard pose that we set, on a plain background (standing side-on for most groups; swimming, flying and a few other groups have poses of their own); where we could find them, the photos come from several photographers (6,369 stickers were made with a board of several images). All but 77 of the early stickers have since been generated again this way; those 77 passed the stricter review as they were. A separate reviewer then checks the result against the field marks. No reference photo is included in this repository.
 
-**Credit and removal.** The reference photos we recorded for each sticker (page, and the author and license where known) are listed in `sticker.reference` in `data/species.json`; stickers generated from a written description alone have `"reference": null`. A breakdown by reference license is in [data/README.md](data/README.md#reference-photos). If one of your photos was used as a reference and you would rather it weren't, [open a takedown request](mailto:hello@birdalbum.com?subject=Takedown%20request) (hello@birdalbum.com) and we will replace the sticker within 7 days.
+**Credit and removal.** The reference photos we recorded for each sticker (page, and the author and license where known) are listed in `sticker.reference` in `data/species.json`; stickers generated from a written description alone have `"reference": null`. A breakdown by reference license is in [data/README.md](data/README.md#reference-photos). If one of your photos was used as a reference and you would rather it weren't, [open a takedown request](../../issues/new?template=takedown.yml) and we will replace the sticker within 7 days.
 
 ## Use it
 
@@ -233,7 +233,7 @@ cd huashu-bird-sticker && git sparse-checkout set data stickers/Strigiformes
 - [Everybird](https://github.com/yusuftaleb/everybird-stickers) by Yusuf Taleb — the stickers, resized and keyed by eBird code.
 - Listed in [Awesome Public Datasets](https://github.com/awesomedata/apd-core) under Biology.
 
-Using it somewhere? Email hello@birdalbum.com and we will add you here.
+Using it somewhere? Open an issue and we will add you here.
 
 ## Credits
 
@@ -244,4 +244,4 @@ Using it somewhere? Email hello@birdalbum.com and we will add you here.
 - Reference photographers: credited per species in `data/species.json`. Reference photos are not included in this repository.
 - Stickers drawn for 鸣迹 (Mingji), a bird-watching notebook app for iOS.
 
-If one of your photos was used as a reference for a sticker and you would rather it weren't, [open a takedown request](mailto:hello@birdalbum.com?subject=Takedown%20request) (hello@birdalbum.com) and we will replace the sticker within 7 days.
+If one of your photos was used as a reference for a sticker and you would rather it weren't, [open a takedown request](../../issues/new?template=takedown.yml) and we will replace the sticker within 7 days.

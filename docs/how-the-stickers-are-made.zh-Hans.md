@@ -52,4 +52,4 @@ TAIL: draw the whole tail at its true length and shape for this species. The can
 
 ## 局限
 
-图和审核都是AI做的，有些错只有懂这些鸟的人才看得出来。熟悉某一科的话，欢迎[帮忙审一个科](mailto:hello@birdalbum.com?subject=Family%20review)；看到画错的，请[报告给我们](mailto:hello@birdalbum.com?subject=Sticker%20mistake)。贡献者名单见[CONTRIBUTORS.md](../CONTRIBUTORS.md)。
+图和审核都是AI做的，有些错只有懂这些鸟的人才看得出来。熟悉某一科的话，欢迎[帮忙审一个科](../../../issues/new?template=family-review.yml)；看到画错的，请[报告给我们](../../../issues/new?template=sticker-error.yml)。贡献者名单见[CONTRIBUTORS.md](../CONTRIBUTORS.md)。

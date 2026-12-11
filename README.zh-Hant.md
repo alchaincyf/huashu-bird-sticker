@@ -182,12 +182,12 @@ const url = idx.cdn + s.file;  // 貼紙網址
 
 每張貼紙之後都由另一位AI審查者評分。2026年11月，我們按野外圖鑑圖版的更嚴格標準把全部貼紙重新審查了一遍：辨識、羽色與斑紋、嘴喙與眼睛、腳與趾、比例五項評分均至少3分（每項滿分4分），辨識項達到4分，且審查者認可其可用作野外圖鑑圖版，才算達標。77張原樣通過，其餘11,025張重新生成，直到新版達標為止。
 
-- **全部11,102張都達到我們的品質標準**（`"meetsQualityBar": true`）：每一張都通過了上述更嚴格審查。審查者是AI，不是鳥類專家，達標不代表沒有錯誤；賞鳥人發現過哪一類錯誤，請見[CONTRIBUTORS.md](CONTRIBUTORS.md)。
+- **全部11,102張都達到我們的品質標準**（`"meetsQualityBar": true`）：每一張都通過了上述更嚴格審查。審查者是AI，不是鳥類專家，達標不代表沒有錯誤；賞鳥人發現過哪一類錯誤，請見[issue #1](../../issues/1)和[issue #3](../../issues/3)。
 - **少數貼紙只依據文字描述生成**，沒有用參考照片（`data/species.json` 裡 `"reference": null`，數量見 [data/README.md](data/README.md#reference-photos)）。它們比對照過照片的貼紙更容易畫錯。在 [birdalbum.com](https://birdalbum.com/) 上，這些貼紙的鳥種頁面都會另外提示。
 
-這些是插畫，不是野外圖鑑的圖版。請把它們當作鳥的親切示意圖；需要仰賴細節時，請再對照圖鑑。如果你發現錯誤，歡迎[寫信告訴我們](mailto:hello@birdalbum.com)——賞鳥人的指正，是這個專案最珍貴的貢獻。
+這些是插畫，不是野外圖鑑的圖版。請把它們當作鳥的親切示意圖；需要仰賴細節時，請再對照圖鑑。如果你發現錯誤，歡迎[開一個 issue](../../issues/new/choose)——賞鳥人的指正，是這個專案最珍貴的貢獻。
 
-**熟悉某一類鳥？**歡迎[幫忙審一個科](mailto:hello@birdalbum.com?subject=Family%20review)，告訴我們這個科裡哪些貼紙畫錯了。你指出的每一張都會重新生成、重新審核，你的名字會寫進 [CONTRIBUTORS.md](CONTRIBUTORS.md)。
+**熟悉某一類鳥？**歡迎[幫忙審一個科](../../issues/new?template=family-review.yml)，告訴我們這個科裡哪些貼紙畫錯了。你指出的每一張都會重新生成、重新審核，你的名字會寫進 [CONTRIBUTORS.md](CONTRIBUTORS.md)。
 
 ## 關於參考照片
 
@@ -195,7 +195,7 @@ const url = idx.cdn + s.file;  // 貼紙網址
 
 **我們怎麼使用參考照片**。畫每一種鳥時，生圖模型會看到一張或幾張參考照片和一段辨識特徵的文字說明，然後畫出一張新的插畫。照片怎麼使用，取決於貼紙是什麼時候生成的。2026 年 11 月以前生成的早期貼紙，每種鳥用一張照片，照片裡鳥的樣貌和姿態都作為參考。2026 年 11 月起，照片只用來核對鳥的樣貌，不使用照片裡的姿態、構圖、背景和光線；每隻鳥都畫成我們訂的標準姿勢，背景留白（多數類群是站立的正側面，游水、飛行等少數類群有各自的姿勢）。在能找到的情況下，照片來自多位拍攝者（6,369 張貼紙用了數張圖片拼成的參考板），讓貼紙反映的是這個物種，而不是某一張照片。早期貼紙除 77 張外都已依這種方式重新生成，這 77 張在更嚴格審查下原樣通過。畫完後由另一個審核模型依辨識特徵檢查。儲存庫中不含任何參考照片。
 
-**署名與移除**。我們記錄下來的每張貼紙的參考照片（頁面，以及已知的作者和授權）都記在 `data/species.json` 的 `sticker.reference` 裡；只憑文字描述生成的貼紙寫 `"reference": null`。依參考照片授權分類的統計請見 [data/README.md](data/README.md#reference-photos)。如果你的照片被用作參考，而你不希望如此，請[提交移除申請](mailto:hello@birdalbum.com?subject=Takedown%20request)（hello@birdalbum.com），我們會在 7 天內更換這張貼紙。
+**署名與移除**。我們記錄下來的每張貼紙的參考照片（頁面，以及已知的作者和授權）都記在 `data/species.json` 的 `sticker.reference` 裡；只憑文字描述生成的貼紙寫 `"reference": null`。依參考照片授權分類的統計請見 [data/README.md](data/README.md#reference-photos)。如果你的照片被用作參考，而你不希望如此，請[提交移除申請](../../issues/new?template=takedown.yml)，我們會在 7 天內更換這張貼紙。
 
 ## 使用方式
 
@@ -228,7 +228,7 @@ cd huashu-bird-sticker && git sparse-checkout set data stickers/Strigiformes
 - [Everybird](https://github.com/yusuftaleb/everybird-stickers)（Yusuf Taleb）：把貼紙縮小後按 eBird 代碼命名使用。
 - 收錄於 [Awesome Public Datasets](https://github.com/awesomedata/apd-core) 的 Biology 分類。
 
-你也在用？寄信到 hello@birdalbum.com 告訴我們，我們加到這裡。
+你也在用？開個 issue 告訴我們，我們加到這裡。
 
 ## 致謝
 
@@ -239,4 +239,4 @@ cd huashu-bird-sticker && git sparse-checkout set data stickers/Strigiformes
 - 參考照片的攝影者：逐物種標示於 `data/species.json`。本儲存庫不包含參考照片。
 - 貼紙為 鸣迹（Mingji）所繪，這是一款 iOS 賞鳥筆記 App。
 
-如果你的照片被用作某張貼紙的參考，而你不希望如此，請[提交移除申請](mailto:hello@birdalbum.com?subject=Takedown%20request)（hello@birdalbum.com），我們會在 7 天內更換這張貼紙。
+如果你的照片被用作某張貼紙的參考，而你不希望如此，請[提交移除申請](../../issues/new?template=takedown.yml)，我們會在 7 天內更換這張貼紙。

@@ -181,12 +181,12 @@ Los 11 102 archivos de pegatinas son ilustraciones hechas con IA. Para cada espe
 
 Después, un revisor de IA independiente puntuó cada pegatina. En noviembre de 2026 volvimos a revisar todas las pegatinas con un criterio más estricto, como láminas de guía de campo: una pegatina solo supera la revisión si la identificación, el plumaje, el pico y el ojo, las patas y los pies, y las proporciones obtienen al menos 3 puntos de 4 en cada apartado, la identificación obtiene 4 y el revisor la aceptaría como lámina de guía de campo. 77 pegatinas la superaron tal como estaban; las otras 11 025 se generaron de nuevo hasta que una versión nueva la superó.
 
-- **Las 11 102 cumplen nuestro nivel de calidad** (`"meetsQualityBar": true`): todas superaron la revisión más estricta descrita arriba. El revisor es una IA, no un experto en aves, así que superarla no significa que una pegatina no tenga errores; véase [CONTRIBUTORS.md](CONTRIBUTORS.md) para ver los tipos de error que han encontrado los observadores de aves.
+- **Las 11 102 cumplen nuestro nivel de calidad** (`"meetsQualityBar": true`): todas superaron la revisión más estricta descrita arriba. El revisor es una IA, no un experto en aves, así que superarla no significa que una pegatina no tenga errores; véanse la [incidencia n.º 1](../../issues/1) y la [incidencia n.º 3](../../issues/3) para ver los tipos de error que han encontrado los observadores de aves.
 - **Algunas se generaron solo a partir de una descripción escrita**, sin foto de referencia (`"reference": null` en `data/species.json`; el número está en [data/README.md](data/README.md#reference-photos)). Es más probable que tengan errores que las pegatinas cotejadas con una foto. En [birdalbum.com](https://birdalbum.com/), la página de la especie lleva un aviso adicional para estas pegatinas.
 
-Son ilustraciones, no láminas de guía de campo. Tómelas como un dibujo amable del ave y consulte una guía de campo antes de fiarse de un detalle fino. Si encuentra un error, [escríbanos un correo](mailto:hello@birdalbum.com): las correcciones de observadores de aves son la contribución más valiosa que puede recibir este proyecto.
+Son ilustraciones, no láminas de guía de campo. Tómelas como un dibujo amable del ave y consulte una guía de campo antes de fiarse de un detalle fino. Si encuentra un error, [abra una incidencia](../../issues/new/choose): las correcciones de observadores de aves son la contribución más valiosa que puede recibir este proyecto.
 
-**¿Conoces bien un grupo de aves?** [Revisa una familia](mailto:hello@birdalbum.com?subject=Family%20review) y dinos qué stickers están mal. Cada uno que señales se vuelve a generar y a revisar, y tu nombre aparecerá en [CONTRIBUTORS.md](CONTRIBUTORS.md).
+**¿Conoces bien un grupo de aves?** [Revisa una familia](../../issues/new?template=family-review.yml) y dinos qué stickers están mal. Cada uno que señales se vuelve a generar y a revisar, y tu nombre aparecerá en [CONTRIBUTORS.md](CONTRIBUTORS.md).
 
 ## Sobre las fotografías de referencia
 
@@ -194,7 +194,7 @@ Son ilustraciones, no láminas de guía de campo. Tómelas como un dibujo amable
 
 **Cómo la usamos.** Para cada especie, al modelo de imagen se le muestran una o varias fotografías de referencia junto con una descripción escrita de los rasgos de identificación, y dibuja una ilustración nueva. Cómo se usaron las fotos depende de cuándo se hizo la pegatina. Las pegatinas antiguas, generadas antes de noviembre de 2026, usaron una foto por especie, y tanto el aspecto del ave como su postura en esa foto sirvieron de referencia. Desde noviembre de 2026, las fotos solo se usan para comprobar cómo es el ave; no usamos la postura, la composición, el fondo ni la iluminación de la foto. Cada ave se dibuja en una postura estándar que fijamos nosotros, sobre un fondo liso (de pie y de perfil en la mayoría de los grupos; las aves que nadan, las que vuelan y algunos otros grupos tienen posturas propias). Cuando pudimos encontrarlas, las fotos proceden de varios fotógrafos, de modo que la pegatina refleje la especie y no una imagen concreta (6369 pegatinas se hicieron con un tablero de varias imágenes). Desde entonces, todas las pegatinas antiguas salvo 77 se han generado de nuevo de esta manera; esas 77 superaron tal como estaban la revisión más estricta. Después, un revisor independiente comprueba el dibujo según los rasgos de identificación. Este repositorio no incluye ninguna fotografía de referencia.
 
-**Créditos y retirada.** Las fotografías de referencia que registramos para cada pegatina (página y, cuando se conocen, autor y licencia) figuran en `sticker.reference`, dentro de `data/species.json`; las pegatinas generadas solo a partir de una descripción escrita tienen `"reference": null`. Un desglose por licencia de las fotografías de referencia está en [data/README.md](data/README.md#reference-photos). Si una de sus fotos se usó como referencia y prefiere que no sea así, [envíe una solicitud de retirada](mailto:hello@birdalbum.com?subject=Takedown%20request) (hello@birdalbum.com) y sustituiremos la pegatina en un plazo de 7 días.
+**Créditos y retirada.** Las fotografías de referencia que registramos para cada pegatina (página y, cuando se conocen, autor y licencia) figuran en `sticker.reference`, dentro de `data/species.json`; las pegatinas generadas solo a partir de una descripción escrita tienen `"reference": null`. Un desglose por licencia de las fotografías de referencia está en [data/README.md](data/README.md#reference-photos). Si una de sus fotos se usó como referencia y prefiere que no sea así, [envíe una solicitud de retirada](../../issues/new?template=takedown.yml) y sustituiremos la pegatina en un plazo de 7 días.
 
 ## Cómo usarlo
 
@@ -227,7 +227,7 @@ cd huashu-bird-sticker && git sparse-checkout set data stickers/Strigiformes
 - [Everybird](https://github.com/yusuftaleb/everybird-stickers), de Yusuf Taleb: los stickers, reducidos y nombrados por código de eBird.
 - Incluido en [Awesome Public Datasets](https://github.com/awesomedata/apd-core), en la categoría Biology.
 
-¿Lo usas en algún sitio? Escribe a hello@birdalbum.com y te añadimos aquí.
+¿Lo usas en algún sitio? Abre un issue y te añadimos aquí.
 
 ## Créditos
 
@@ -238,4 +238,4 @@ cd huashu-bird-sticker && git sparse-checkout set data stickers/Strigiformes
 - Fotógrafos de las imágenes de referencia: se citan por especie en `data/species.json`. Las fotografías de referencia no se incluyen en este repositorio.
 - Pegatinas dibujadas para 鸣迹 (Mingji), una libreta de observación de aves para iOS.
 
-Si una de sus fotos se usó como referencia para una pegatina y prefiere que no sea así, [envíe una solicitud de retirada](mailto:hello@birdalbum.com?subject=Takedown%20request) (hello@birdalbum.com) y sustituiremos la pegatina en un plazo de 7 días.
+Si una de sus fotos se usó como referencia para una pegatina y prefiere que no sea así, [envíe una solicitud de retirada](../../issues/new?template=takedown.yml) y sustituiremos la pegatina en un plazo de 7 días.
