@@ -1,5 +1,11 @@
 # Changelog / 更新记录
 
+## 2.3.15 — 2026-12-12
+
+**1 sticker corrected after a user report.** / **按用户报错改正1张贴纸。**
+
+- *Anthocephala berlepschi* (Tolima Blossomcrown): the white postocular spot now sits directly behind the eye, level with it, instead of below and behind it with dark feathering in between ([#35](https://github.com/alchaincyf/huashu-bird-sticker/issues/35)). While checking it we also found the tail tips drawn buff; they are now broad white, as described for this species. Only the area around the eye and the tail tips were redrawn; the rest of the sticker is unchanged. / 托利马花顶蜂鸟：白色眼后斑改为紧贴眼后缘、与眼平齐，不再偏在眼的后下方、和眼之间隔着暗色羽毛（[#35](https://github.com/alchaincyf/huashu-bird-sticker/issues/35)）。核对时还发现尾端画成了皮黄色，已改为本种应有的宽白色尾端。只重画了眼周和尾端，贴纸其余部分不变。
+
 ## 2.3.14 — 2026-12-11
 
 **8 stickers redrawn after user reports, and 52 stickers flipped to face left.** / **按用户报错重画8张贴纸，另有52张翻转为头朝左。**

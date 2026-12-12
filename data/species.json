@@ -1,5 +1,5 @@
 {
- "version": "2.3.14",
+ "version": "2.3.15",
  "taxonomy": "AviList v2026",
  "count": 11011,
  "species": [
@@ -344878,7 +344878,7 @@
    "sticker": {
     "file": "stickers/Apodiformes/Trochilidae/Anthocephala_berlepschi.webp",
     "kind": "ai-illustration",
-    "reviewScore": 100,
+    "reviewScore": 60,
     "meetsQualityBar": true,
     "license": "CC-BY-4.0",
     "reference": {
