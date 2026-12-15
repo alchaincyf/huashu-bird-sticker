@@ -1,5 +1,11 @@
 # Changelog / 更新记录
 
+## 2.3.16 — 2026-12-15
+
+**1 sticker redrawn after a user report.** / **按用户报错重画1张贴纸。**
+
+- *Rowettia goughensis* (Gough Finch): the sticker showed the bird looking back over its shoulder, so after the left-facing flip in 2.3.14 its body faced left but its beak pointed right ([#36](https://github.com/alchaincyf/huashu-bird-sticker/issues/36)). It has been redrawn standing side-on with head and body both facing left, and passed review and the toe count again. Its reference is now a board of three iNaturalist photos instead of a single photo. / 高夫岛雀：原贴纸是回头姿势，2.3.14统一朝左镜像后变成身体朝左、喙朝右（[#36](https://github.com/alchaincyf/huashu-bird-sticker/issues/36)）。已重画为正侧面站姿、头和身体都朝左，重新通过严审和数趾检查。参考改为三张iNaturalist照片组成的参考板，不再是单张照片。
+
 ## 2.3.15 — 2026-12-12
 
 **1 sticker corrected after a user report.** / **按用户报错改正1张贴纸。**

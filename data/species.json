@@ -1,5 +1,5 @@
 {
- "version": "2.3.15",
+ "version": "2.3.16",
  "taxonomy": "AviList v2026",
  "count": 11011,
  "species": [
@@ -1448119,14 +1448119,28 @@
    "sticker": {
     "file": "stickers/Passeriformes/Thraupidae/Rowettia_goughensis.webp",
     "kind": "ai-illustration",
-    "reviewScore": 85,
+    "reviewScore": 95,
     "meetsQualityBar": true,
     "license": "CC-BY-4.0",
     "reference": {
-     "type": "photo",
-     "page": "https://rsis.ramsar.org/ris/1868",
-     "author": "Steffen Oppel",
-     "license": "Not recorded"
+     "type": "reference-board",
+     "items": [
+      {
+       "page": "https://www.inaturalist.org/observations/203513903",
+       "author": "whale_nerd",
+       "license": "CC BY-NC"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/340785551",
+       "author": "Simon Plat",
+       "license": "CC BY-NC"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/392635082",
+       "author": "taisha568",
+       "license": "CC BY-NC"
+      }
+     ]
     }
    },
    "previous": [
