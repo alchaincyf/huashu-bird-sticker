@@ -1,5 +1,5 @@
 {
- "version": "2.3.16",
+ "version": "2.3.17",
  "taxonomy": "AviList v2026",
  "count": 11011,
  "species": [
@@ -224990,7 +224990,7 @@
    "sticker": {
     "file": "stickers/Charadriiformes/Laridae/Larus_delawarensis.webp",
     "kind": "ai-illustration",
-    "reviewScore": 95,
+    "reviewScore": 90,
     "meetsQualityBar": true,
     "license": "CC-BY-4.0",
     "reference": {
@@ -467669,7 +467669,7 @@
    "sticker": {
     "file": "stickers/Piciformes/Galbulidae/Jacamerops_aureus.webp",
     "kind": "ai-illustration",
-    "reviewScore": 95,
+    "reviewScore": 90,
     "meetsQualityBar": true,
     "license": "CC-BY-4.0",
     "reference": {
@@ -611717,7 +611717,7 @@
    "sticker": {
     "file": "stickers/Passeriformes/Tityridae/Laniisoma_buckleyi.webp",
     "kind": "ai-illustration",
-    "reviewScore": 85,
+    "reviewScore": 90,
     "meetsQualityBar": true,
     "license": "CC-BY-4.0",
     "reference": {

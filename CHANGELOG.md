@@ -1,5 +1,15 @@
 # Changelog / 更新记录
 
+## 2.3.17 — 2026-12-21
+
+**4 stickers redrawn after user reports.** / **按用户报错重画4张贴纸。**
+
+- *Larus canus* (Common Gull) and *Larus delawarensis* (Ring-billed Gull): legs drawn too short, so the birds looked crouched ([#38](https://github.com/alchaincyf/huashu-bird-sticker/issues/38), [#39](https://github.com/alchaincyf/huashu-bird-sticker/issues/39)). Checked against the reference photos and AVONET measurements (tarsus about as long as the bill); the cause was a wrong note in our feature cards. Both are redrawn with longer legs, the bare tarsus about as long as the bill. / 普通海鸥、环嘴鸥：腿画得太短，像蹲着（[#38](https://github.com/alchaincyf/huashu-bird-sticker/issues/38)、[#39](https://github.com/alchaincyf/huashu-bird-sticker/issues/39)）。对照参考照片和AVONET量度（跗跖与喙差不多长）核实属实，根源是我们特征卡里写错了。两张都已重画，腿加长，露出的跗跖与喙差不多长。
+- *Jacamerops aureus* (Great Jacamar): drawn with a thin decurved bill, long exposed legs and a stocky body, more like a sunbird than a jacamar ([#40](https://github.com/alchaincyf/huashu-bird-sticker/issues/40)). Redrawn with a slender body, long graduated tail, very short tarsi and a straight dagger-like bill. / 大鹟䴕：喙细长下弯、腿长外露、身体矮胖，更像太阳鸟（[#40](https://github.com/alchaincyf/huashu-bird-sticker/issues/40)）。已重画为修长身体、长楔尾、很短的跗跖和直的匕首状喙。
+- *Laniisoma buckleyi* (Andean Laniisoma): bill too short ([#41](https://github.com/alchaincyf/huashu-bird-sticker/issues/41)). Redrawn with the bill lengthened to about half the head length, slightly hooked at the tip. / 安第斯鵙伞鸟：喙画短了（[#41](https://github.com/alchaincyf/huashu-bird-sticker/issues/41)）。已重画，喙加长到约头长的一半，喙尖微钩。
+
+All four passed review and the toe count again. / 四张都重新通过了严审和数趾检查。
+
 ## 2.3.16 — 2026-12-15
 
 **1 sticker redrawn after a user report.** / **按用户报错重画1张贴纸。**
